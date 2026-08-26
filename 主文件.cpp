@@ -20,6 +20,14 @@ public:
 		return HP;
 	}
 };
+class Shop {
+private:
+	int NumofObject;
+public:
+	int getnumofo() {
+		return NumofObject;
+	}
+};
 int main() {
 	return 0;
 	//This is the new content

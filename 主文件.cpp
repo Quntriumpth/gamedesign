@@ -20,6 +20,10 @@ public:
 		return HP;
 	}
 };
+class NotWarBlock {
+private:
+	int Blocktype;
+};
 int main() {
 	return 0;
 	//This is the new content

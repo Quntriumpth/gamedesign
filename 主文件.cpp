@@ -20,6 +20,14 @@ public:
 		return HP;
 	}
 };
+class Shop {
+private:
+	int NumofObject;
+public:
+	int getnumofo() {
+		return NumofObject;
+	}
+};
 class NotWarBlock {
 private:
 	int Blocktype;

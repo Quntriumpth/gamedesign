@@ -110,7 +110,7 @@ int Map1[5] = { 1,2,5,3,4 };
 int Map2[6] = { 2,1,1,5,3,4 };
 int Map3[7] = { 2,2,1,1,5,3,4 };
 void DrawMap(int floor, int step) {
-	Refruesh();
+	Refresh();
 	for (int i = 0;i < 8;i++) {
 		for (int j = 0;j < 100;j++) {
 			Themap[i][j] = " ";

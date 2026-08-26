@@ -1,6 +1,13 @@
 #include<iostream>
 #include<random>
+#include<vector>
+#include<memory>
+#include<string>
 using namespace std;
+/*给小组成员：
+*使用Refresh()以全屏刷新
+*使用rm.getnum(min,max)以获得一定范围（闭区间）的随机int
+*/
 void Refresh() {
 	cout << "\033[2J\033[H" << flush;
 }
@@ -16,17 +23,10 @@ public:
 		return dist(rd);
 	}
 };
+RandomManager rm;
+//以下为主要运行程序
 
 int main() {
-	while (1) {
-		RandomManager rm;
-		int a;
-		cout << rm.getnum(1, 10) << endl;
-		cout << rm.getnum(20, 30) << endl;
-		cout << rm.getnum(100, 130) << endl;
-		cin.ignore();
-		Refresh();
-	}
 
-	return 0;
+
 }

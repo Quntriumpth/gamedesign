@@ -2,8 +2,16 @@
 #include<string>
 #include<vector>
 #include<memory>
-
 using namespace std;
+class Mycharacter {
+private:
+	int HP;
+public:
+	int getHP(){
+		return HP;
+	}
+};
+
 int main() {
 	return 0;
 	//This is the new content
